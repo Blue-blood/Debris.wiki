@@ -11,3 +11,6 @@ http://dockone.io/article/101
 
 4.git常用命令
 https://notes.wanghao.work/2015-06-29-Git%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4.html
+
+5.shadowsocks-libev服务端部署，开启UDP转发和OneTimeAuthentication教程
+http://www.helloss.pw/shadowsocks-libev-udprelay-ota/
