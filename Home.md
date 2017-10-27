@@ -17,3 +17,6 @@ http://www.helloss.pw/shadowsocks-libev-udprelay-ota/
 
 6.使用 supervisor 管理进程
 http://liyangliang.me/posts/2015/06/using-supervisor/
+
+7.Gradle使用手册
+https://www.gitbook.com/book/benweizhu/gradle-best-practice/details
